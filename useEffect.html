@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Fetching Data</title>
+		<link rel="stylesheet" href="style.css" />
+		<link rel="stylesheet" href="ft-syntax-highlight.min.css" />
+	</head>
+	<body>
+		<h1 style="display: flex; justify-content: center">
+			Fetching Data with useEffect
+		</h1>
+		<ul>
+			<li>Real applications get data from servers (using APIs)</li>
+			<li>
+				Fetching is a Side Effect (work that reaches outside the component's
+				pure render logic)
+			</li>
+			<li>
+				Other side effects are network calls, timers, subscriptions and manual
+				DOM changes
+			</li>
+			<li>
+				React provides <code>useEffect()</code> to run side effects safely
+			</li>
+		</ul>
+
+		<pre>
+            <code>
+import {useState, useEffect} from 'React';
+function users() {
+
+    //useEffect Syntax- useEffect((&ltcallback&gt) => {}, [&ltdependancy array&gt])
+
+    const [data, setData] = useState()
+    useEffect (() => {
+        fetch("https://api.github.com.users")
+        .then(response => response.json())
+        .then(val => setData(val))
+    }, [])
+    return (
+        &ltul&gt
+            {data.map((item) => {
+                return(&ltli key={item.id}&gt {item.title} &lt/li&gt)
+            })}
+        &lt/ul&gt
+    )
+}
+            </code>
+        </pre>
+	</body>
+</html>

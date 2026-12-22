@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<script src="https://code.jquery.com/jquery-4.1.0.slim.min.js"></script>
+		<title>JQuery</title>
+		<style>
+			pre {
+				display: inline-block;
+				border: 1px solid black;
+				color: rgb(41, 52, 52);
+				padding: 10px;
+			}
+		</style>
+	</head>
+	<script>
+		$(function () {
+			$("#s_clik").click(function () {
+				$(this).css("background-color", "yellow");
+			});
+			$("#d_clik").dblclick(function () {
+				$(this).css("background-color", "yellow");
+			});
+			$("#m_ntr").mouseenter(function () {
+				$(this).css("background-color", "yellow");
+			});
+			$("#m_lev").mouseleave(function () {
+				$(this).css("background-color", "yellow");
+			});
+			$("#m_hvr").hover(
+				function () {
+					$(this).css("background-color", "yellow");
+				},
+				function () {
+					$(this).css("background-color", "white");
+				},
+			);
+		});
+	</script>
+	<body>
+		<h2>JQuery</h2>
+		<ul>
+			<li>A Lightweight JS Library</li>
+			<li>Makes it much easier to use JS on one's website</li>
+			<li>
+				Takes a lot of common tasks (that require may lines of JS code to
+				accomplish) and wraps them into methods (which can be called with a
+				single line of code)
+			</li>
+			<li>
+				Also simplifies a lot of complex JS, e.g.- AJAX calls and DOM
+				Manipulation
+			</li>
+		</ul>
+		<h3>Features</h3>
+		<ul>
+			<li>HTML</li>
+			<li>HTML Event Methods</li>
+			<li>Dom Manipulation</li>
+			<li>Effects and Animation</li>
+			<li>AJAX</li>
+			<li>Utilities</li>
+			<li>CSS Manipulation</li>
+			<li></li>
+			<li></li>
+		</ul>
+		<h3>Why JQuery?</h3>
+		<p>
+			Despite an abundance of JS Libraries and Frameworks in the wild, JQuery is
+			probably the most popular and extendable one. The biggest companies
+			(MAANG, FAANg, etc) on the web use it.
+		</p>
+		<h3>Syntax</h3>
+		<ol>
+			<li>Select HTML Element</li>
+			<li>Perform actions on it</li>
+			<code>
+				<pre>$(selectors).action()</pre>
+			</code>
+		</ol>
+		<ul>
+			<li><b>$</b>: Defines/accesses JQuery</li>
+			<li><b>selectors</b>: used to select/find any HTML Element</li>
+			<li><b>action</b>: Whatever action is needed to be performed</li>
+		</ul>
+		e.g. -
+		<code>
+			<pre>
+$(this).hide()
+$("p").hide()
+$(".text").hide()
+$("#text").hide()</pre
+			>
+		</code>
+		<h3>The Document Ready Event</h3>
+		<ol>
+			<li>All JQuery methods are consumed inside Document Ready Event</li>
+			<li>
+				This prevents any JQuery code from running before the document is
+				finished loading
+			</li>
+
+			<li>
+				Also allows us to have JS Code before the <code>body</code> element
+			</li>
+			<li>
+				<b
+					>NOTE: It's good practice to wait for a document to be fully loaded
+					and ready before working on it.</b
+				>
+			</li>
+			<code>
+				<pre>
+&ltscript&gt
+	$(function() {
+	    // Write jquery here. eg-
+	    $("#message").text("Hello from jQuery!");
+	    ...
+	});
+&ltscript&gt
+</pre
+				>
+			</code>
+		</ol>
+		<h3>JQuery Selectors</h3>
+		<ul>
+			<li>One of the most important parts of JQuery Library</li>
+			<li>Allow us to select and manipulate HTML Elements</li>
+			<li>
+				Used to find/select HTML Elements based on their name, ID, Classes,
+				types, Attributes, etc.
+			</li>
+			<li>Based on</li>
+			<li>
+				In addition to the existing CSS Selectors (whom it's based upon), it has
+				custom selectors.
+			</li>
+			<li>Each selector starts with <code>$()</code>. E.g-</li>
+			<ul>
+				<li><b>The Element Selector - </b></li>
+				<ul>
+					<li>It selects an element by its name</li>
+					<li><code>$("p")</code></li>
+				</ul>
+
+				<li><b>ID Selector</b></li>
+				<ul>
+					<li>Selects HTML Elements by using their ID Name</li>
+					<li><code>$("#p")</code></li>
+				</ul>
+
+				<li><b>Class Selector</b></li>
+				<ul>
+					<li>Selects HTML Elements by using their ID Name</li>
+					<li><code>$(".p")</code></li>
+				</ul>
+
+				<li>Other Selectors -</li>
+				<ul>
+					<li>
+						<b><code>$("p:first")</code></b
+						>:
+					</li>
+					<li>
+						<b><code>$("p.text")</code></b
+						>:
+					</li>
+					<li>
+						<b><code>$(this)</code></b
+						>:
+					</li>
+				</ul>
+			</ul>
+		</ul>
+
+		<h3>JQuery Event Methods</h3>
+		<ul>
+			<li>JQuery is tailored to respond to events in a HTML page</li>
+			<li>
+				All different visitors'/users' actions that a webpage can respond to are
+				called <b>events</b>
+			</li>
+			<li>
+				An event represents the precise moment when something happens to the
+				webpage
+			</li>
+		</ul>
+		<h4>Syntax -</h4>
+		<code>$('p').click</code> to assign a click event to all paragraphs on a
+		page
+		<h4>
+			Commonly Used Methods (Can be tried out by interacting with sample codes)
+		</h4>
+		<ul>
+			<li>
+				<code>click()</code> : Attaches an event handler function to an HTML
+				Element that's executed when the user clicks on it <br />
+				<pre id="s_clik"><code>
+$("p").click (function()
+{
+	$(this).hide();
+})
+				</code></pre>
+			</li>
+			<li>
+				<code>dbclick()</code> : Attaches an event handler function to an HTML
+				Element that's executed when the user double-clicks on it <br />
+				<pre id="d_clik"><code>
+$("p").dbclick (function()
+{
+	$(this).hide();
+})
+				</code></pre>
+			</li>
+			<li>
+				<code>mouseenter()</code> : Attaches an event handler function to an
+				HTML Element that's executed when the user's cursor enters it <br />
+				<pre id="m_ntr"><code>
+$("p").mouseenter (function()
+{
+	alert("Moused entered a paragraph");
+})
+				</code></pre>
+			</li>
+			<li>
+				<code>mouseleave()</code> : Attaches an event handler function to an
+				HTML Element that's executed when the user's cursor leaves it <br />
+				<pre id="m_lev"><code>
+$("p").mouseleave (function()
+{
+	alert("Moused left a paragraph");
+})
+				</code></pre>
+			</li>
+			<li>
+				<code>hover()</code> : [DEPRECATED] Takes 2 functions and is a
+				combination of mouseenter() and mouseleave() methods.<br />
+				<ul>
+					<li>The first function is executed when mouse enters the element</li>
+					<li>The second function is executed when mouse leaves the element</li>
+				</ul>
+				<code>
+					<pre id="m_hvr">
+$("p").hover (function()
+{
+	alert("Moused entered a paragraph");
+}
+function()
+{
+	alert("Mouse left")
+})
+</pre
+					>
+				</code>
+			</li>
+		</ul>
+	</body>
+</html>

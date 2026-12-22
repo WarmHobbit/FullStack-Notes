@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Deployment</title>
+	</head>
+	<body>
+		<h2>Deployment</h2>
+		<ul>
+			<li>
+				The process of moving an application from a local dev environment to a
+				production server, making it live and accessible
+			</li>
+			<li></li>
+			<li></li>
+		</ul>
+		<h2>Key Deployment Steps (CI/CD Pipelining) -</h2>
+		<ol>
+			<li>
+				<b>BUILD: </b>
+				<ul>
+					<li>Compiling and bundling the application code</li>
+					<li>E.g.- minifying the JS, packaging the backend, integrating</li>
+				</ul>
+			</li>
+			<li>
+				<b>TESTING: </b>
+				<ul>
+					<li>Running Integrated Tests to ensure the code works as expected</li>
+					<li>E.g.- Unit Testing, Integration Testing, End-to-End Testing</li>
+				</ul>
+			</li>
+			<li>
+				<b>RELEASE: </b>
+				<ul>
+					<li>
+						Packaging the compiled code with environment specific configuration
+					</li>
+					<li>E.g.- DB Connection string, API Keys,</li>
+				</ul>
+			</li>
+			<li>
+				<b>DEPLOYMENT AND LAUNCH: </b>
+				<ul>
+					<li>Pushing release to server and starting the application</li>
+				</ul>
+			</li>
+			<li>
+				<b>MONITORING: </b>
+				<ul>
+					<li>Tracking Appliastion performance and health in realtime</li>
+				</ul>
+			</li>
+		</ol>
+		<h2>Common Deployment Tools and Strategies</h2>
+		<ol>
+			<li>
+				<h3>CI/CD (github actions, jenkings)</h3>
+				<ul>
+					<li>
+						Automates entire process of builing, testing and deploying the
+						application
+					</li>
+				</ul>
+			</li>
+			<li>
+				<h3>Containerization (Docker)</h3>
+				<ul>
+					<li>
+						Packages the application and its dependencies to ensure it runs the
+						same way in all the environments
+					</li>
+				</ul>
+			</li>
+		</ol>
+	</body>
+</html>

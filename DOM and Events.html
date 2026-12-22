@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>DOM & Events</title>
+		<style>
+			.WindowObject {
+				background-color: bisque;
+				width: 170px;
+				padding: 5px;
+			}
+			.DocumentObject {
+				background-color: blueviolet;
+				width: fit-content;
+				position: relative;
+				margin: 10px;
+				padding: 3px;
+			}
+		</style>
+	</head>
+
+	<body>
+		<h1>Document Object Model</h1>
+		<ul>
+			<li>Used to manipulate HTML pages</li>
+			<li>Syntax for targeting HTML elements-</li>
+			<ol>
+				<li>Document.getElementById()</li>
+				<li>Document.getElementByClassname()</li>
+				<li>Document.QuerySelector()</li>
+				<li>Document.QuerySelectorAll()</li>
+			</ol>
+		</ul>
+		<br />
+		<div class="WindowObject">
+			<p>Window Object</p>
+			<div class="DocumentObject">
+				<p>Document Object</p>
+			</div>
+		</div>
+		<br />
+		<ol>
+			<li><b>.innerHTML : </b>returns the raw HTML content of an element</li>
+			<li><b>.innerText : </b>returns all visible text from an HTML element</li>
+			<li>
+				<b>.TextContent : </b>returns all text (visible + hidden) from an HTML
+				element
+			</li>
+		</ol>
+	</body>
+</html>

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Document</title>
+	</head>
+	<body>
+		<h3>Classes</h3>
+
+		<p>
+			JS introduced the <code>class</code> keyword over the prototype for
+			syntactic sugar
+		</p>
+
+		<pre><code>
+        class Person 
+        { 
+            Constructor(name, age) 
+            { 
+                this.name = name 
+                this.age = age 
+            } 
+
+            Greet() 
+            { 
+                console.log("Hello! This is ${this.name} and I am ${this.age} years old") 
+            } 
+        }
+    </code></pre>
+
+		<h3>Encapsulation</h3>
+		<p>
+			Binding the data and method inside the class by using
+			<code>getter</code> and <code>setter</code> methods
+		</p>
+
+		<h3>Inheritance</h3>
+		<ul>
+			<li>
+				The property/ability of derived classes to acquire some properties from
+				their parent class
+			</li>
+			<li>Achievved by using <code>extends</code> keyword</li>
+			<li>
+				For example -
+				<pre>
+        class Animal {
+            speak() {
+                console.log("Animal can make sounds")
+            }
+        }
+        class Dog extends Animal {
+            speak() {
+                console.log("Dog can bark")
+            }
+        }
+    </pre
+				>
+			</li>
+		</ul>
+
+		<h3>Polymorphism</h3>
+		<ul>
+			<li>Refers to the same method behaving differently</li>
+			<li>Achieved by overloading and overriding</li>
+		</ul>
+
+		<h3>Abstraction</h3>
+		<ul>
+			<li></li>
+		</ul>
+
+		<h4>
+			JS Supports all OOPS Aspects such as objects, classes, inheritance,
+			polymorphism and abstraction and
+		</h4>
+	</body>
+</html>

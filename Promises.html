@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>JS Promises</title>
+	</head>
+	<body>
+		<pre>
+        <code>
+            let url = ""
+            let promise = new Promise((resolve, reject) => {
+                fetch(url)
+                    .then((response) => {
+                        if (!response.ok) {
+                            console.log("Something went wrong")
+                        }
+                        return response.json();
+                    })
+                    .then((data) => {
+                        console.log(data)
+                    })
+            })
+        </code>
+
+        <input type="url" id="ip">
+        <input type="button" id="btn" value="Submit">
+
+        <div id="data"></div>
+
+    </pre>
+
+		<script>
+			document.getElementById("btn").addEventListener("click", () => {
+				console.log(document.getElementById("ip").value);
+
+				let url = document.getElementById("ip").value;
+				console.log(url);
+				let promise = new Promise((resolve, reject) => {
+					fetch(url)
+						.then((response) => {
+							if (!response.ok) {
+								console.log("Something went wrong");
+								return;
+							}
+							console.log(response);
+						})
+						.then((data) => {
+							console.log(data);
+							document.getElementById("data").textContent = data;
+						});
+				});
+			});
+		</script>
+	</body>
+</html>

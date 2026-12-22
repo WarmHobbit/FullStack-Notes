@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Redux</title>
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body>
+		<h1>Introduction to Redux</h1>
+		<h2>tl;dr</h2>
+		<ul>
+			<li>State Management Library</li>
+			<li>Useful for Large Products</li>
+			<li>Compatible with Vanilla JS, Angular, React, Vue</li>
+		</ul>
+		<h2>About</h2>
+		<ul>
+			<li>A predictable container for JS Applications</li>
+			<li>
+				Keeps the entire state of an application in one central place, known as
+				'the store'
+			</li>
+			<li>Allows states to change in a stict and controlled way</li>
+			<li>Not tied to react</li>
+		</ul>
+		<h2>The Problem Faced in Development</h2>
+		<ul>
+			<li>
+				In a small app, each component can keep its own data (local state) and
+				manage it, making work easier
+			</li>
+			<li>
+				As the app grows, many components need the same data and thus it gets
+				passed down through many layers of components (called
+				<b>prop drilling</b>) or get <b>out of sync</b>
+			</li>
+			<li>
+				When a bug appears, it's hard to find which element changed the value
+				and when.
+			</li>
+		</ul>
+
+		<li>
+			<u
+				><b> Redux' Solution</b> - keeping one global state and enforcing rules
+				on how and when it can change</u
+			>
+		</li>
+
+		<h2>Key Features</h2>
+		<ul>
+			<li><b> Predictable</b>: Same actions always produce same new state</li>
+			<li>
+				<b>Centralized</b>: All states live in one store making them easier to
+				find, save and restore
+			</li>
+			<li>
+				<b>Flexible</b>: Works with any view layer, sugch as Angular, React,
+				Vue, or Valilla JS
+			</li>
+			<li>
+				<b>Testable</b>: Reducers are pure functions, so they can be tested
+				without a browser or mock server
+			</li>
+		</ul>
+		<h2>When to use Redux</h2>
+		<ol>
+			<li>Many components sharing the same data</li>
+			<li>Frequent state changes</li>
+			<li>App is large with many devs working on it</li>
+		</ol>
+		<h2>3 Principles of Redux</h2>
+		<ol>
+			<li>
+				<b><i>Single Source of Truth</i></b>
+			</li>
+			<li>
+				<b><i>State is Read-only</i></b>
+			</li>
+			<li>
+				<b><i>Changes made by pure functions only</i></b>
+			</li>
+		</ol>
+		<h2>Core Concepts of Redux</h2>
+		<ul>
+			<!-- Four Building Blocks -->
+
+			<li>
+				<i>State</i>: The data of your application stored as a plain JS Object
+			</li>
+			<li>
+				<i>Action</i>: A plain object describing what happened.
+				<b>Must have a type</b>
+			</li>
+			<li>
+				<i>Reducer</i>: A pure function
+				<code>(State, action) => new State</code> that decides how the state
+				changes in response to each action. It's only placed where state
+				modifications happen, making it centralized and debuggable
+			</li>
+			<li>
+				<i>Store</i>: A single store that holds the states and provides 3
+				methods. If the program logic grows, the reducer can be split but the
+				store can't.
+			</li>
+		</ul>
+	</body>
+</html>

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Memory management</title>
+	</head>
+	<body>
+		<h3>Memory Management</h3>
+		In JS, memory is divided into 2 types-
+		<ol>
+			<li>
+				Call Stck -
+				<ul>
+					<li>
+						Stores -
+						<ul>
+							<li>function calls</li>
+							<li>local variables</li>
+							<li>execution context</li>
+						</ul>
+					</li>
+					<li>works on LIFO property</li>
+					<p>
+						Example- <br />
+						<code>
+							function add(a,b) {return a+b} <br />
+							function calculate() { <br />
+							let x = 5 <br />
+							let y = 9 <br />
+							return add(x,y) <br />
+							} <br />
+							console.log(calculate()) <br />
+						</code>
+						<br />
+
+						1. <code>console.log(calculate())</code> pushes
+						<code>calculate()</code> into the call stack <br />
+						2. Inside <code>calculate</code>, <code>add(x,y)</code> pushes
+						<code>add()</code> into callstack <br />
+						3.
+					</p>
+				</ul>
+			</li>
+			<li>Heap -</li>
+			<ul>
+				<li>Stores</li>
+				<ul>
+					<li>Objects</li>
+					<li>Arrays</li>
+					<li>Complex data functions</li>
+				</ul>
+				<li>Managed dynamically by garbage collector</li>
+				<li></li>
+			</ul>
+		</ol>
+		<p>
+			User reference is stored in stack while the actual object is stored in
+			Heap
+		</p>
+	</body>
+</html>

@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Spring MVC</title>
+	</head>
+	<body>
+		<h2>Workflow of Spring MVC</h2>
+		<ol>
+			<li>User sends request through browser</li>
+			<li>dispatcher servlet receives all requests</li>
+			<li>
+				Handler mapping maps all requests to the correct controller method
+			</li>
+			<li>The controller processes the request and calls the Model layer</li>
+			<!-- Attach image -->
+		</ol>
+
+		<h2>Advantages</h2>
+		<ol>
+			<li>
+				<b>Separation of concerns</b>
+				: Each MVC layer handles a specific role
+			</li>
+			<li>
+				<b>Flexible View technology: </b>
+				Supports JSP, ThymeLeaf, JSTL, etc.
+			</li>
+			<li>
+				<b>Easy Integration: </b>
+				It supports and works smoothly with Spring Boot, Hibernate, JSP
+			</li>
+			<li>
+				<b>Reusable and Testable:</b>
+				In MVC, each layer can be tested independently and supports thotough
+				testing
+			</li>
+		</ol>
+
+		<h2>RESTful APIs</h2>
+		<ul>
+			<li><b>RE</b>presentational <b>S</b>tate <b>T</b>ransfer</li>
+			<li>
+				Architectural style used to create web services that communicate using
+				HTTP
+			</li>
+			<li>
+				A Resful API allows clients (like frontlends, mobile applications, etc)
+				to perform operations on resources using standard HTTP methods (GET,
+				POST, PUT, PATCH, DELETE)
+			</li>
+		</ul>
+
+		<h2>Spring Boot and REST</h2>
+		<ul>
+			<li>
+				Spring Boot makes building RESTful APIs easy using annotations like
+				<ol>
+					<li><b>@RestController:</b> defines the REST API</li>
+					<li><b>@RequestMapping:</b> uses @getmapping and @postMapping</li>
+					<li><b>@RequestBody</b> maps JSON request body to Java Object</li>
+					<li>
+						<b>@RequestParam / @RequestVariable:</b> extracts value from request
+					</li>
+				</ol>
+			</li>
+		</ul>
+
+		<h2>Architecture of REST MVC</h2>
+		<!-- attach image -->
+
+		<h2>Advantages of REST API</h2>
+		<ul>
+			<li>Easy to create and scale web services</li>
+			<li>Follows stateless architecture</li>
+			<li>Integrates Easily with frontend frameworks like React, Angular</li>
+			<li>Supports JSON and XML format</li>
+			<li>Uses lightweight HTTP methods for better performance</li>
+		</ul>
+
+		<h2>Maven</h2>
+		<ul>
+			<li>Build automation and project management</li>
+			<li>Widely used in Java Full Stack development</li>
+			<li>
+				Simplifies dependency managemnt, Project structure, build, testing and
+				deployment
+			</li>
+			<li>
+				<u><i>Imp!</i></u
+				><b>Cohesion, coupling (tight and loose coupling)</b>
+			</li>
+			<li>
+				Features-
+				<ul>
+					<li>Managing project Dependencies</li>
+					<li>Providing a Standard Directory Structure</li>
+					<li>Automating Build and Packing</li>
+					<li>Helps in Versioning</li>
+					<li>Plugin Management</li>
+				</ul>
+			</li>
+			<li>
+				Commands
+				<ul>
+					<li><b>mvn clean:</b> removes old compiled files</li>
+					<li><b>mvn compile: </b>compiles java code</li>
+					<li><b>mvn test: </b>runs testcases</li>
+					<li><b>mvn package: </b>mvn.package</li>
+					<li><b>mvn install: </b> it installs build into local repository</li>
+					<li><b>mvn springboot run: </b>runs springboot applications</li>
+				</ul>
+			</li>
+			<li>
+				Steps to project -
+				<ol>
+					<li>Launch Eclipse</li>
+					<li>Create new Maven ProjectAdd dependencies in Pom.xml</li>
+					<li>write source code</li>
+					<li>open cmd</li>
+					<li>mvn clean</li>
+					<li>mvn compile</li>
+					<li>mvn package</li>
+					<li>deploy generated var or jar file</li>
+				</ol>
+			</li>
+		</ul>
+
+		<h2>Database</h2>
+		<ul>
+			<li>
+				FS Development requires careful consideration of both databases for
+				better
+			</li>
+			<li>
+				Choice of DB depends largely on application data structure, scalability
+				need and consistency requirement. Databses are typically classified into
+				relational and non-relational.
+			</li>
+			<li>
+				<b>Sharding, Horizonatal and vertical scaling <u>Homework</u> </b>
+			</li>
+			<h3>Relational Databases</h3>
+			<ul>
+				<li>SQL is Non Procedural</li>
+				<li>Keys Important, subqueries, correlated queries</li>
+				<li>
+					Data is stored in structured Tables with predefined schema and
+					enforced relationships between the data
+				</li>
+				<li>Relationships are enforced between data</li>
+				<li>
+					E.g.-
+					<pre>
+MySQL: Popular, open source, known for reliability and performance, good for ecommerce and CMS
+Postgre SQL: Advanced, Feature rich, open Source, supports complex queries and advanced datatypes like json and bson (Binary JSON), often used in enterprise applications
+SQLite: Lightweight, file-based, ideal for mobile/small applications
+				</pre
+					>
+				</li>
+			</ul>
+			<h3>Non Relational</h3>
+			<ul>
+				<li>Offer flexible schemas</li>
+				<li>
+					Can store data in various formats (e.g.- documents, key-value pairs,
+					graphs)
+				</li>
+				<li>
+					E.g.-
+					<pre>
+MongoDB: Document oriented NoSQL DB, stores data in flexible json-like format, highly scalable, suited for data with dynamic schemas.
+Redis: (not really a db) Extremely fast, in-memory, key-value store, used for caching, session management and realtime data (like leaderboards)
+Cassandra: (most optimized) A column-family store, optimized for high availability and horizontal scaling across many servers
+				</pre
+					>
+				</li>
+			</ul>
+			<li>
+				Best use of NoSQL DB is when dealing with un/semi structured data while
+				needing high scalability and flexibility in data model.
+			</li>
+		</ul>
+	</body>
+</html>

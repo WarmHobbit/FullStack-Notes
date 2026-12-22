@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Routing Multiple Pages</title>
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body>
+		<h1>Routing Multiple Pages</h1>
+		<h2>Mapping URL to Components Without Page Reloading</h2>
+		<ul>
+			<li>React Apps are usually single page appilcations (SPAs)</li>
+			<li>
+				The browser loads one HTML page and JS swaps the visible components,
+				routing maps URLs to components without requireing a full page reload so
+				that the navigation fells faster and application-like
+			</li>
+			<li></li>
+		</ul>
+		<h2>
+			Difference between traditional multi page site vs SPA with React Router
+		</h2>
+		<table>
+			<tr>
+				<th>Traditional Multi-page Site</th>
+				<th>React Single Page App</th>
+			</tr>
+			<tr>
+				<td>Each like requests a new HTML page from server</td>
+				<td>Only one HTML file is loaded</td>
+			</tr>
+			<tr>
+				<td>Full page reload during navigation</td>
+				<td>JS Updates the UI amd renders the component accordingly</td>
+			</tr>
+			<tr>
+				<td>Slower transitions (due to entire page reload)</td>
+				<td>Faster tansitions (compared to MPAs)</td>
+			</tr>
+		</table>
+
+		<h2>Setup for React Router</h2>
+		<div>
+			Step - 1:
+			<pre><code>npm install react-router-dom</code></pre>
+			<br />
+			Step - 2:
+			<code>
+				<pre>
+import {BrowserRouter, Routes, Route, Link} from "react-router-dom"
+function Home() { return (&lth1&gt Homepage &lt/h1&gt) }
+function About() {return (&lth1&gt About Page &lt/h1&gt)}
+export default dunction App() {
+    return (
+        &ltBrowserRouter&gt
+            &ltnav&gt
+                &ltLink to="/"&gt Home &ltLink&gt
+            &lt/nav&gt
+            &ltRoutes&gt
+                &ltRoute path="/" element={&ltHome/&gt}
+                &ltRoute path="/about" element={&ltAbout/&gt} /&gt
+            &lt/Routes&gt
+        &lt/BrowserRouter&gt
+    );
+}</pre
+				>
+			</code>
+		</div>
+
+		<h2>Core Building Blocks of React Router</h2>
+		<ol>
+			<li>
+				<b>Browser Router</b>
+
+				<ul>
+					<li>Wraps the app</li>
+					<li>Enables mapping using Browser History API</li>
+				</ul>
+			</li>
+			<li>
+				<b>Routes</b>
+				<ul>
+					<li>A container</li>
+					<li>Looks at the current URL and renders the first watching route</li>
+				</ul>
+			</li>
+			<li>
+				<b>Route</b>
+				<ul>
+					<li>Defines Path (the URL) and Element</li>
+					<li>Displays the component</li>
+				</ul>
+			</li>
+			<li>
+				<b>Link</b>
+				<ul>
+					<li>Navigation without page reload</li>
+					<li>Renders a new component linked to it</li>
+				</ul>
+			</li>
+		</ol>
+
+		<h2>Other Features</h2>
+		<ul>
+			404 Not Found:
+			<code>&ltRoute path="*" element="{&ltMissing /&gt}" /&gt</code>
+		</ul>
+	</body>
+</html>

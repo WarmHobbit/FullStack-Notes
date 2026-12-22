@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>AJAX</title>
+	</head>
+	<body>
+		<h1>AJAX</h1>
+		<ul>
+			<li>
+				Stands for <b>A</b>synchronus <b>J</b>avaScript <b>A</b>nd <b>X</b>ML
+			</li>
+			<li>
+				A technique used in web development to create dynamic, fast and
+				interactive web applications without reloading the entire page
+			</li>
+			<li>
+				Uses a combination of -
+				<ul>
+					<li>
+						Browser's built-in XML HTTP Request (to request data from web
+						server)
+					</li>
+					<li>JS and HTML DOM (To work with received data)</li>
+				</ul>
+			</li>
+			<li>
+				Allows Web Pages to be updated asynchronously by exchanging the data
+				with a web server behind the senes
+			</li>
+			<li>
+				This implies that it's possile to update part of a webpage without
+				reloading the whole page
+			</li>
+		</ul>
+		<h2>Key Points</h2>
+		<ul>
+			<li>
+				Allows data Tx and Rx in the background without needing user interaction
+			</li>
+			<li>JS Handles the Req. and Resp. logic</li>
+			<li>
+				XML / JSON are the formats in which data is usually transferred
+				(now-a-days JSON is preferred over XML)
+			</li>
+		</ul>
+		<h2>Working <i>(imp!)</i></h2>
+		<ol>
+			<li>An event occurrs in a webpage</li>
+			<li>An <code>XMLHttpRequest</code> Object is created by JS</li>
+			<li>That XHR Object Sends a req. to a web server</li>
+			<li>
+				The server processes the req. and sends a resp. back to the webpage
+			</li>
+			<li>JS reads that resp.</li>
+			<li>Suitable actions are performed by JS</li>
+		</ol>
+		<h2>Example</h2>
+		<code>
+			<pre style="display: inline-block; border: 1px solid black">
+
+	&ltbutton id="Result"&gtGet Data&lt/button&gt
+	&ltp id="Data"&gt&lt/p&gt
+	&ltscript&gt
+		const Button = document.getElementById("Result");
+		Button.addEventListener("click", () =&gt {
+			loadData();
+		});
+		const URL = "https://api.github.com/users";
+		const loadData = () =&gt {
+			fetch(URL)
+				.then((Response) =&gt Response.text())
+				.then((Data) =&gt {
+					document.getElementById("Data").innerHTML = Data;    
+				});
+		};
+	&lt/script&gt
+			</pre
+			>
+		</code>
+		<br />
+		<button id="Result">Get Data</button>
+		<p style="display: inline-block; border: 1px solid green" id="Data"></p>
+		<script>
+			const Button = document.getElementById("Result");
+			Button.addEventListener("click", () => {
+				loadData();
+			});
+			const URL = "https://api.github.com/users";
+			const loadData = () => {
+				fetch(URL)
+					.then((Response) => Response.text())
+					.then((Data) => {
+						document.getElementById("Data").innerHTML = Data;
+					});
+			};
+		</script>
+		<br />
+		<h3>Real World Uses of AJAX</h3>
+		<ul>
+			<li>Calling APIs: eg- loading map on the page without reloading it</li>
+			<li>Live form validation</li>
+			<li>Search suggestions in search bar</li>
+			<li>Infinite Scrolling</li>
+		</ul>
+
+		<br />
+	</body>
+</html>

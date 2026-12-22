@@ -1,0 +1,6 @@
+Give extra information about an element
+All HTML elements can have multiple attributes
+Attributes are always specified in the opening tags
+
+E.g. - the href attribute specifies the URL of the webpage the link goes to, the anchor tag defines a hyperlink 
+the src attribute: the image tag is used to embed an image in a HTML page. the src attribute specifies the path to the image to be displayed

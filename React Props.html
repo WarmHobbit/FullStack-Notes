@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>React Props</title>
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body>
+		<h2>Props</h2>
+		<ol>
+			<li>React apps havae a tree of components</li>
+			<li>
+				Props (short for properties) are the mechanism by which a parent
+				component can send data to a child component
+			</li>
+			<li>
+				They make components reusable (like a function) by acting like its
+				arguments
+			</li>
+		</ol>
+		<code style="display: inline-block">
+			<pre>
+                import welcome from "./welcome.jsx"
+                function App() {
+                    return (
+                        &lt&gt
+                            &ltwelcome name = "Sumit" />
+                        &lt/&gt
+                    );
+                }
+                export default App
+            </pre
+			>
+			<pre>
+                function welcome(props) {
+                    return (
+                        &ltdiv&gt
+                            &lth1&gtHello, welcome {Props.name}&lt/h1&gt
+                        &lt/div&gt
+                    )
+                }
+                export default welcome
+            </pre
+			>
+		</code>
+
+		<h2>Key Points</h2>
+		<ol>
+			<li>Props are an object</li>
+			<li>All attributes passed to a component are bumdled into one object</li>
+			<li>
+				Props are read-only (immutable). A component must never modify its own
+				prop- changes must happen in the parent component or through states
+			</li>
+			<li>
+				ONE-WAY Data Flow: data moves only downstream (parent -> child) a child
+				can't push data up through prop to its parent.
+			</li>
+			<li>
+				Any JS Value can be a prop. E.g.- Strings, Numbers, Booleans, Arrays,
+				Objects, Functions. Even other components/JSX can be sent as a prop.
+			</li>
+		</ol>
+
+		<h3>Special Children Prop</h3>
+		<ul>
+			<li>
+				Whtever's placed between a component's opening and closing tags arrives
+				as <code>props.children</code>
+			</li>
+			<li>
+				This is how refer components (such as card, model, and layout) are built
+			</li>
+		</ul>
+		<h3>State(DynamicData)</h3>
+	</body>
+</html>
